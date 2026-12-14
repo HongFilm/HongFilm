@@ -13,9 +13,7 @@
 
 **HongFilms** is an offline-first film production software suite built in Yogyakarta, Indonesia for cinematographers, camera assistants (1st AC / 2nd AC), DITs, and script supervisors across Southeast Asia.
 
-Film sets frequently operate inside soundstages and remote exteriors with zero cell signal. HongFilms unifies pre-production framing and on-set logging into one reliable, local-first application so camera crews can work without paper spreadsheets, fragmented apps, or mandatory internet access.
-
-Try the live web app directly with zero sign-up required: **[app.hongfilms.com](https://app.hongfilms.com)**
+Film sets frequently operate inside soundstages and remote exteriors with zero cell signal. HongFilms unifies pre-production framing and on-set logging into one reliable, local-first platform so camera crews can work without paper spreadsheets, fragmented apps, or mandatory internet access.
 
 ---
 
@@ -23,18 +21,19 @@ Try the live web app directly with zero sign-up required: **[app.hongfilms.com](
 
 | Module | Status | Description |
 | :--- | :--- | :--- |
-| **Cam** | Live (`app.hongfilms.com`) | Director's viewfinder backed by a manufacturer-sourced database of **27 cinema cameras** across 7 brands (ARRI, Sony, RED, Blackmagic, Canon, Panasonic, DJI) in **180 recording modes** and **22 cinema lens series**, with dual framelines, gyroscope calibration, and anamorphic squeeze calculation. |
-| **Log** | Live (`app.hongfilms.com` & `HongFilm/honglog`) | Multi-camera (A to Z) digital slate and camera report logger with one-tap PRINT / HOLD / NG status, automatic clip naming, portable `.hongfilms` project backups, and deterministic A4 landscape PDF and CSV daily camera reports built for DIT handoff. |
+| **Cam** | Live | Director's viewfinder backed by a manufacturer-sourced database of **27 cinema cameras** across 7 brands (ARRI, Sony, RED, Blackmagic, Canon, Panasonic, DJI) in **180 recording modes** and **22 cinema lens series**, with dual framelines, gyroscope calibration, and anamorphic squeeze calculation. |
+| **Log** | Live | Multi-camera (A to Z) digital slate and camera report logger with one-tap PRINT / HOLD / NG status, automatic clip naming, portable `.hongfilms` project backups, and deterministic A4 landscape PDF and CSV daily camera reports built for DIT handoff. |
 | **Note** | In Development | Script supervisor continuity logging, scene breakdown, and photo references linked directly to logged takes. |
 | **Grade** | In Development | On-set `.CUBE` 3D LUT management, frame grabs, and look bible reference packages for post-production colorists. |
 
 ---
 
-## Engineering Architecture
+## Engineering & Source Access
 
 - **100% Offline-First Core:** On-device SQLite persistence (OPFS on web PWA, native SQLite on iOS and Android) with deterministic local PDF/CSV export.
 - **Bilingual by Design:** Full Indonesian and English interface aligned with real Indonesian commercial and cinema set terminology.
-- **Public Mobile Repository:** [`HongFilm/honglog`](https://github.com/HongFilm/honglog) ([`v1.0.0` release](https://github.com/HongFilm/honglog/releases/tag/v1.0.0) with standalone iOS IPA and Android APK builds).
+- **Public Product Showcase & Documentation:** [`HongFilm/hongfilms`](https://github.com/HongFilm/hongfilms) (product previews, sample A4 camera report output, and technical overview).
+- **Proprietary Source Code:** Core mobile (iOS/Android), web PWA, API, billing, and sync repositories are private.
 
 ---
 
@@ -43,7 +42,7 @@ Try the live web app directly with zero sign-up required: **[app.hongfilms.com](
 | Name | Role | Profile |
 | :--- | :--- | :--- |
 | **Shinosuke Alexander Swandjaya** | Founder (Product & Mobile Engineering) | [Portfolio](https://shinosukeas.netlify.app/) |
-| **Muhammad Abel Abhinaya Riananto** | Co-Founder (Software Engineering & Film Ecosystem) | [@muhamadabel](https://github.com/muhamadabel) / [LinkedIn](https://www.linkedin.com/in/muhammad-abel-abhinaya-riananto-944376326/) |
+| **Muhammad Abel Abhinaya Riananto** | Co-Founder (Software Engineering & Film Ecosystem) | [@muhamadabel](https://github.com/muhamadabel) / [LinkedIn](https://www.linkedin.com/in/muhamadabel/) |
 | **Hafidz Rizqullah Prasetya** | Co-Founder (Product Systems, Infrastructure & Business) | [@hafidzrizqullahprasetya](https://github.com/hafidzrizqullahprasetya) |
 
 ---
